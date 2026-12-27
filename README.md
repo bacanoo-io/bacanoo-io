@@ -10,14 +10,14 @@ Norca (Network Orca) platform
 
 <br>
 
-| Project                                  | What it is                                                             | &nbsp;           |
-|:-----------------------------------------|:-----------------------------------------------------------------------|:-----------------|
-| 🔭 Norca                                    |  Workload orchestrator and scheduler                                   |                  |  
-| 🔭 Norca Registry                           |  Main system registry                                                  |                  |  
-| 🔭 Norca Global Registry                    |  User space registry                                                   |                  |  
-| 🔭 Norca Deployer                           |  Deployment automatization                                             |                  |  
-| 🔭 Norca GitOps                             |  Git ops automatization                                                |                  |  
-| 💬 Norca Documentation                      |  Norca main documentation site                                         |                  |  
+| Project                                  | What it is                                                             |
+|:-----------------------------------------|:-----------------------------------------------------------------------|
+| 🔭 Norca                                    |  Workload orchestrator and scheduler                                   | 
+| 🔭 Norca Registry                           |  Main system registry                                                  | 
+| 🔭 Norca Global Registry                    |  User space registry                                                   | 
+| 🔭 Norca Deployer                           |  Deployment automatization                                             | 
+| 🔭 Norca GitOps                             |  Git ops automatization                                                | 
+| 💬 Norca Documentation                      |  Norca main documentation site                                         | 
 
 
 <!--
