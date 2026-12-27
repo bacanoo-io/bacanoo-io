@@ -3,6 +3,13 @@
 <h1>·&nbsp;Bacanoo &nbsp;·&nbsp;</h1>
 </div>
 
+<br>
+
+Norca (Network Orca) platform
+---
+
+<br>
+
 | Project                                  | What it is                                                             | &nbsp;           |
 |:-----------------------------------------|:-----------------------------------------------------------------------|:-----------------|
 | 🔭 Norca                                    |  Workload orchestrator and scheduler                                   |                  |  
